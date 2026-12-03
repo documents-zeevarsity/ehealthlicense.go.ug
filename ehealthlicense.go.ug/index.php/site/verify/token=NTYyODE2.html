@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The national portal for licensing and verifying health professionals, facilities and laboratories in Uganda - UMDPC and AHPC.">
+    <meta name="theme-color" content="#00658d">
+    <link rel="icon" type="image/svg+xml" href="../../../img/uganda-coat-of-arms.svg">
+    <meta name="csrf-param" content="_csrf-frontend">
+    <meta name="csrf-token" content="eRrbWK6mZ5JeNc-YQ-hcGGJRgnBra7cJC_bgHX6cudw9T-wdyPMe6AoA_s0w3jtQVWP6ICQ01lNks5AvCKrrlw==">
+    <title>Verification</title>
+    <link href="../../../css/styles.css" rel="stylesheet">
+    <link href="../../../../cdn.jsdelivr.net/npm/bootstrap-icons%401.11.3/font/bootstrap-icons.min.css"
+
+      rel="stylesheet">
+    <link href="../../../../unpkg.com/aos%402.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap"
+
+      rel="stylesheet">
+    <link href="../../../assets/ab97dab5/styles.css" rel="stylesheet">
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>    <![endif]-->
+  </head>
+  <body class="front"> <!-- ===================== HEADER / NAV ===================== -->
+    <header class="site-header">
+      <nav class="nav-pill container" aria-label="Primary"> <a class="nav-brand"
+
+          href="/index.php/site/home"> <img src="../../../img/uganda-coat-of-arms.svg"
+
+            alt=""> <span class="nav-brand__text"> <span class="nav-brand__title">eHealth&nbsp;Uganda</span>
+            <span class="nav-brand__sub">Health Professionals Portal</span> </span>
+        </a>
+        <ul class="nav-menu">
+          <li><a class="nav-link" href="/index.php/site/home">Home</a></li>
+          <li><a class="nav-link" href="/index.php/search">Find</a></li>
+          <li><a class="nav-link" href="/index.php/site/cpd-activities">CPD
+              Activities</a></li>
+          <li><a class="nav-link" href="/index.php/site/cpd-providers">CPD
+              Providers</a></li>
+          <li><a class="nav-link" href="/index.php/site/documentation">Documentation</a></li>
+          <li class="nav-dropdown"> <a class="nav-link nav-dropdown__toggle" href="#"
+
+              role="button" aria-haspopup="true" aria-expanded="false">Help <i
+
+                class="bi bi-chevron-down caret" aria-hidden="true"></i></a>
+            <ul class="nav-dropdown__menu">
+              <li><a class="nav-link" href="/index.php/site/faq">FAQs</a></li>
+              <li><a class="nav-link" href="/index.php/site/terms">Terms &amp;
+                  Privacy</a></li>
+              <li><a class="nav-link" href="/index.php/site/umdpc-data-protection">Data
+                  Protection</a></li>
+            </ul>
+          </li>
+        </ul>
+        <div class="nav-actions"> <a class="nav-utility-link" href="/index.php/site/registration">Create
+            Account</a> <a class="btn btn-accent btn-login-desktop" href="/index.php/site/login">Login</a>
+          <button class="theme-toggle" type="button" data-theme-toggle="" aria-label="Toggle dark mode">
+            <i class="bi bi-moon-stars icon-moon" aria-hidden="true"></i> <i class="bi bi-sun icon-sun"
+
+              aria-hidden="true"></i> </button> <button class="nav-toggle" type="button"
+
+            aria-label="Open menu" aria-expanded="false"> <i class="bi bi-list"
+
+              aria-hidden="true"></i> </button> </div>
+      </nav>
+    </header>
+    <!-- Mobile drawer -->
+    <div class="nav-backdrop" hidden=""></div>
+    <aside class="nav-drawer" aria-label="Mobile menu" aria-hidden="true"> <button
+
+        class="drawer-close" type="button" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+      <div class="drawer-utility"> <a class="btn btn-ghost btn-sm" href="/index.php/site/registration">Create
+          Account</a> <a class="btn btn-accent btn-sm" href="/index.php/site/login">Login</a>
+      </div>
+      <ul class="drawer-menu">
+        <li><a class="nav-link" href="/index.php/site/home">Home</a></li>
+        <li><a class="nav-link" href="/index.php/search">Find</a></li>
+        <li><a class="nav-link" href="/index.php/site/cpd-activities">CPD
+            Activities</a></li>
+        <li><a class="nav-link" href="/index.php/site/cpd-providers">CPD
+            Providers</a></li>
+        <li><a class="nav-link" href="/index.php/site/documentation">Documentation</a></li>
+        <li> <button class="drawer-menu-btn" type="button" data-drawer-sub-toggle="drawerHelp"
+
+            aria-expanded="false" style="all:unset;display:block;width:100%;padding:.75rem .5rem;font-weight:600;font-size:1.05rem;cursor:pointer;">Help</button>
+          <ul class="drawer-sub" id="drawerHelp" hidden="">
+            <li><a class="nav-link" href="/index.php/site/faq">FAQs</a></li>
+            <li><a class="nav-link" href="/index.php/site/terms">Terms &amp;
+                Privacy</a></li>
+            <li><a class="nav-link" href="/index.php/site/umdpc-data-protection">Data
+                Protection</a></li>
+          </ul>
+        </li>
+      </ul>
+    </aside>
+    <main id="main">
+      <section class="page-hero" style="padding-bottom:var(--space-7);">
+        <div class="container page-hero__inner">
+          <nav aria-label="Breadcrumb" style="font-size:.82rem;color:rgba(255,255,255,.6);margin-bottom:1.5rem;">
+            <a href="/index.php/site/home" style="color:rgba(255,255,255,.7);">Home</a>
+            <i class="bi bi-chevron-right" style="font-size:.6rem;margin:0 .4rem;"></i>
+            <a href="/index.php/search" style="color:rgba(255,255,255,.7);">Find</a>
+            <i class="bi bi-chevron-right" style="font-size:.6rem;margin:0 .4rem;"></i>
+            Profile </nav>
+          <h1 class="display-xl" style="font-size:clamp(1.8rem,1.4rem+1.6vw,2.4rem);">Verification</h1>
+          <div></div>
+          <div class="d-flex align-items-center gap-4 flex-wrap">
+            <div class="pro-card__photo" style="width:120px;height:140px;background:rgba(255,255,255,.12);color:#fff; overflow:hidden">
+              <img src="../../../images/1713780926Ojok%20isaac.jpg" alt="Ojok Isaac ">
+              <span class="pro-card__council-tag" style="--council-accent:var(--color-council-umdpc);">AHPC</span>
+            </div>
+            <div>
+              <div class="d-flex align-items-center gap-2 flex-wrap mb-2"> <span
+
+                  class="pill pill-status" style="background-color: var(--color-status-success-soft); color: #1e9e6a;">Registration:
+                  Active</span> <span class="pill pill-status" style="background-color: var(--color-status-success-soft); color: #1e9e6a;">License:
+                  Active</span> </div>
+              <h1 class="display-xl" style="font-size:clamp(1.7rem,1.3rem+1.6vw,2.4rem);">Ojok
+                Isaac </h1>
+              <p class="lede" style="color:rgba(255,255,255,.82);max-width:54ch;"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section container">
+        <div class="detail-grid">
+          <div data-aos="fade">
+            <h2 class="mb-3" style="font-size:1.2rem;">Registration details</h2>
+            <div class="keyfacts" style="margin-top:0;">
+              <div class="keyfact">
+                <div class="keyfact__label">Council</div>
+                <div class="keyfact__value" style="font-size:.95rem;">Allied
+                  Health Professionals Council</div>
+              </div>
+              <div class="keyfact">
+                <div class="keyfact__label">Registration No.</div>
+                <div class="keyfact__value" style="font-size:.95rem;">11929</div>
+              </div>
+              <div class="keyfact">
+                <div class="keyfact__label">Registration date</div>
+                <div class="keyfact__value" style="font-size:.95rem;">2011-08-05</div>
+              </div>
+              <div class="keyfact">
+                <div class="keyfact__label">Registration status</div>
+                <div class="keyfact__value" style="font-size:.95rem;"> <span class="pill pill-status"
+
+                    style="background-color: var(--color-status-success-soft); color: #1e9e6a;">Registration:
+                    Active</span> </div>
+              </div>
+            </div>
+            <h2 class="mt-5 mb-3" style="font-size:1.2rem;">Licence details</h2>
+            <div class="keyfacts" style="margin-top:0;">
+              <div class="keyfact">
+                <div class="keyfact__label">Category</div>
+                <div class="keyfact__value" style="font-size:.95rem;">Annual
+                  Practising Licence</div>
+              </div>
+              <div class="keyfact">
+                <div class="keyfact__label">Licence number</div>
+                <div class="keyfact__value" style="font-size:.95rem;">2024562815</div>
+              </div>
+              <div class="keyfact">
+                <div class="keyfact__label">Licence expiry</div>
+                <div class="keyfact__value" style="font-size:.95rem;">2025-12-31</div>
+              </div>
+              <div class="keyfact">
+                <div class="keyfact__label">Licence status</div>
+                <div class="keyfact__value" style="font-size:.95rem;"> <span class="pill pill-status" style="background-color: var(--color-status-success-soft); color: #1e9e6a;">License:
+                    Active</span> </div>
+              </div>
+            </div>
+            <h2 class="mt-5 mb-3" style="font-size:1.2rem;">Gazette details</h2>
+            <div class="keyfacts" style="margin-top:0;">
+              <div class="keyfact">
+                <div class="keyfact__label">Category</div>
+                <div class="keyfact__value" style="font-size:.95rem;">Gazette</div>
+              </div>
+              <div class="keyfact">
+                <div class="keyfact__label">Extract number</div>
+                <div class="keyfact__value" style="font-size:.95rem;">2024104579788</div>
+              </div>
+              <div class="keyfact">
+                <div class="keyfact__label">Extract expiry</div>
+                <div class="keyfact__value" style="font-size:.95rem;">2021-12-31</div>
+              </div>
+              <div class="keyfact">
+                <div class="keyfact__label">Extract status</div>
+                <div class="keyfact__value" style="font-size:.95rem;"> <span class="pill pill-status" style="background-color: var(--color-status-success-soft); color: #1e9e6a;">Active</span>
+                </div>
+              </div>
+            </div>
+            <h2 class="mt-5 mb-3" style="font-size:1.2rem;">Qualifications</h2>
+            <div class="card-soft">
+              <div class="d-flex align-items-center justify-content-between py-2"
+
+                style="border-bottom:1px solid var(--color-border-secondary);">
+                <div><strong style="font-size:.95rem;">Diploma In Clear Blood Papito
+                    Laboratory Techniques</strong>
+                  <div class="text-tertiary" style="font-size:.82rem;">Jinja
+                    Medical Laboratory Training School · 2009</div>
+                </div>
+                <span class="pill pill-status pill-open">Verified</span> </div>
+            </div>
+          </div>
+          <aside class="detail-aside" data-aos="fade">
+            <div class="card-soft">
+              <div class="d-flex align-items-center gap-2 mb-2"><i class="bi bi-shield-check"
+
+                  style="color:var(--color-status-success)"></i><strong>Verified
+                  record</strong></div>
+              <p class="text-secondary-soft" style="font-size:.88rem;">This
+                information is drawn from the official register of the Allied
+                Health Professionals Council.</p>
+              <div class="d-flex flex-column gap-2 mt-3"> <a class="btn btn-ghost btn-sm"
+
+                  href="/index.php/search"><i class="bi bi-arrow-left me-1"></i>
+                  Back to results</a> </div>
+            </div>
+            <div class="assist mt-4"> <strong class="d-block mb-2">Report an
+                issue</strong>
+              <div class="assist__row"><i class="bi bi-telephone"></i> UMDPC:
+                +256 200 904 427</div>
+              <div class="assist__row"><i class="bi bi-telephone"></i> AHPC:
+                +256 706 345 688</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-lockup"><img src="img/uganda-coat-of-arms.svg" alt=""><span>Health
+                Professionals<br>
+                Portal Uganda</span></div>
+            <p>The national digital platform for licensing and verifying health
+              professionals, facilities and laboratories across Uganda.</p>
+            <div class="footer-councils"><img src="../../../img/umdpc-logo.png"
+
+                alt="UMDPC"><img src="../../../img/ahpc-logo.png" alt="AHPC"></div>
+          </div>
+          <div class="footer-col">
+            <h4>Portal</h4>
+            <ul>
+              <li><a href="/index.php/search">Find a practitioner</a></li>
+              <li><a href="/index.php/site/cpd-activities">CPD Activities</a></li>
+              <li><a href="/index.php/site/cpd-providers">CPD Providers</a></li>
+              <li><a href="/index.php/site/documentation">Documentation</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Councils</h4>
+            <ul>
+              <li><a href="https://umdpc.go.ug" target="_blank" rel="noopener">UMDPC</a></li>
+              <li><a href="https://ahpc.go.ug" target="_blank" rel="noopener">AHPC</a></li>
+              <li><a href="/index.php/site/umdpc-data-protection">Data
+                  Protection</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Help</h4>
+            <ul>
+              <li><a href="/index.php/site/faq">FAQs</a></li>
+              <li><a href="/index.php/site/terms">Terms &amp; Privacy</a></li>
+              <li><a href="/index.php/site/login">Login</a></li>
+              <li><a href="/index.php/site/registration">Create Account</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom"><span class="footer-arms"><img src="../../../img/uganda-coat-of-arms.svg"
+
+              alt=""><span>For God and My Country</span></span><a href="/index.php/site/terms">Terms
+            of use and privacy policy</a></div>
+      </div>
+    </footer>
+    <script src="../../../../unpkg.com/aos%402.3.4/dist/aos.js"></script>
+    <script>
+    (function () {
+      var input = document.getElementById("faqSearch");
+      var items = [].slice.call(document.querySelectorAll(".acc-item"));
+      var groups = [].slice.call(document.querySelectorAll("[data-grp]"));
+      var empty = document.getElementById("faqEmpty");
+      input.addEventListener("input", function () {
+        var q = this.value.trim().toLowerCase();
+        var any = false;
+        items.forEach(function (it) {
+          var match = it.textContent.toLowerCase().indexOf(q) !== -1;
+          it.style.display = match ? "" : "none";
+          if (match) any = true;
+        });
+        // hide group titles + lists with no visible items
+        groups.forEach(function (g) {
+          var list = g.nextElementSibling;
+          var visible = list.querySelectorAll('.acc-item:not([style*="display: none"])').length;
+          g.style.display = visible ? "" : "none";
+          list.style.display = visible ? "" : "none";
+        });
+        empty.style.display = any ? "none" : "";
+      });
+    })();
+  </script>
+    <div id="modal" class="fade modal" role="dialog" tabindex="-1">
+      <div class="modal-dialog modal-md">
+        <div class="modal-content">
+          <div id="modalHeader" class="modal-header"> <button type="button" class="close"
+
+              data-dismiss="modal" aria-hidden="true">×</button> </div>
+          <div class="modal-body">
+            <div id="modalContent">
+              <div style="text-align:center"><blink>Loading...</blink><br>
+                Please wait</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../../../assets/6a12b16f/jquery.js"></script>
+    <script src="../../../assets/9d7a0084/yii.js"></script>
+    <script src="../../../js/scripts.js"></script>
+    <script src="../../../assets/87fc0c19/js/bootstrap.js"></script>
+    <script>jQuery(function ($) {
+jQuery('#modal').modal({"show":false,"backdrop":"static","keyboard":false});
+});</script>
+  </body>
+</html>
